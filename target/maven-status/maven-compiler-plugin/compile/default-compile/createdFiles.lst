@@ -1,0 +1,7 @@
+edu\caio\conversor\ConversorApplication.class
+edu\caio\conversor\TemperatureOperator.class
+edu\caio\conversor\controller\ConversorController.class
+edu\caio\conversor\NumberConverter.class
+edu\caio\conversor\exceptions\UnsupportedTemperatureTargetException.class
+edu\caio\conversor\exceptions\ExceptionResponse.class
+edu\caio\conversor\handler\CustomizedResponseEntityExceptionHandler.class
